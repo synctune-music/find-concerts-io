@@ -4,13 +4,15 @@ import AppProvider from '@/components/AppProvider';
 import Header from '@/components/Header';
 import { AppNotice } from '@/components/Ui';
 import Telemetry from '@/components/Telemetry';
-import { STATIC_SITE } from '@/lib/site';
+import { SOCIAL_IMAGE, STATIC_SITE } from '@/lib/site';
 import { THEME_COLORS, THEME_SCRIPT } from '@/lib/theme';
+import { appOrigin } from '@/server/config';
 import './globals.css';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(appOrigin()),
   title: {
     default: 'Rock and metal gigs / Find Concerts',
     template: '%s / Find Concerts',
@@ -25,6 +27,18 @@ export const metadata: Metadata = {
     'live music',
   ],
   referrer: 'no-referrer',
+  openGraph: {
+    type: 'website',
+    siteName: 'Find Concerts',
+    images: {
+      url: `${BASE_PATH}${SOCIAL_IMAGE.path}`,
+      type: 'image/png',
+      width: SOCIAL_IMAGE.width,
+      height: SOCIAL_IMAGE.height,
+      alt: SOCIAL_IMAGE.alt,
+    },
+  },
+  twitter: { card: 'summary_large_image' },
   icons: {
     icon: {
       url: `${BASE_PATH}/mark.svg`,

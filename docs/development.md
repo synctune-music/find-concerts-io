@@ -127,6 +127,11 @@ and notification icons use its 180x180 PNG counterpart,
 `public/apple-touch-icon.png`. Keep both assets in sync when changing the mark,
 and bump the public-shell cache version in `public/sw.js`.
 
+`public/social.png` is the 1200x630 picture shown when a link is shared. Run
+`npm run social-image` to redraw it after changing the mark, the tagline, or the
+cities. It needs Playwright's Chromium. Pages built ahead of time take the
+picture's address from `APP_ORIGIN` at build time, so set it for the build too.
+
 ## Verification
 
 ```bash

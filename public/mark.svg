@@ -1,16 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="mark-title">
   <title id="mark-title">Find Concerts mosher</title>
   <rect width="64" height="64" fill="#ffd91a"/>
-  <g fill="none" stroke="#111" stroke-width="6.5" stroke-linejoin="round">
-    <path d="M17 25.5 7.5 27 5.5 13"/>
-    <path d="m26 22.5 10-6.5-2-12"/>
-    <path d="M25 41 12 43.5 17 57H6"/>
-  </g>
-  <path d="m17 23 8.5-1.5 9 20-9 2z" fill="#111" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
-  <circle cx="20.5" cy="14" r="5.5" fill="#111"/>
-  <path d="M27 12.2 11.5 14.7l-.5-3.5 3-.5C14.3 7 17 4.5 20.3 4.5c3.9 0 6.5 3 6.7 7.7z" fill="#ff7a4d"/>
-  <g transform="translate(43.5 37.5) rotate(24)">
-    <path d="M0-23c-8 0-12.5 5.5-12.5 13C-12.5-3-9 0-9 5.5V11c0 6 3.5 10 9 10s9-4 9-10V5.5C9 0 12.5-3 12.5-10c0-7.5-4.5-13-12.5-13z" fill="#fff" stroke="#111" stroke-width="3"/>
-    <path d="m-7.5-14.5 7.5 4.5 7.5-4.5M-7.5-5.5 0-1l7.5-4.5M-5 11H5" fill="none" stroke="#111" stroke-width="4.5"/>
+  <g transform="translate(4.5 1.8) scale(.84)">
+    <path d="M14 30 6 37 1 29" fill="none" stroke="#111" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M20 27 28 24 29 13" fill="none" stroke="#111" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M12.5 29 18.5 25.5 28.5 38 23 42.5z" fill="#111" stroke="#111" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M26 42 29.5 51.5 24.5 60" fill="none" stroke="#111" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="translate(23.5 60) rotate(91) scale(0.85)" stroke="#111" stroke-linejoin="round"><path d="M-5-4.5C-2-6-1-8-.5-11c.4-3.5 2-5.5 5-5.5V6H-5z" fill="#ff7a4d" stroke-width="2.5"/><path d="M4-17.5c3 0 5 1.5 5 4V4.5C9 6.5 8 7.5 6 7.5H4z" fill="#fff" stroke-width="2.5"/></g>
+    <path d="M27 37 44 22 50 40 29 43.5z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+    <path transform="translate(45.5 29) rotate(18) scale(1.15)" d="M0-19C-7-19-10.5-14.5-10.5-8.5-10.5-3-7.5 0-7.5 5v4.5c0 5 3 8.5 7.5 8.5s7.5-3.5 7.5-8.5V5c0-5 3-8 3-13.5C10.5-14.5 7-19 0-19z" fill="#ff7a4d" stroke="#111" stroke-width="2.8"/>
+    <g transform="translate(51 26) rotate(18) scale(1.15)" stroke="#111"><path d="M0-19C-7-19-10.5-14.5-10.5-8.5-10.5-3-7.5 0-7.5 5v4.5c0 5 3 8.5 7.5 8.5s7.5-3.5 7.5-8.5V5c0-5 3-8 3-13.5C10.5-14.5 7-19 0-19z" fill="#fff" stroke-width="2.8"/><path d="m-6.5-12 6.5 4 6.5-4M-6-4.5l6 4 6-4M-4.5 10h9" fill="none" stroke-width="3.8"/></g>
+    <g transform="translate(12.5 17.5) rotate(-18)"><circle r="5.5" fill="#111"/><path d="M6.3-1H-10.5v-3.3h4.3C-5.5-7.7-3-9.3 0-9.3c4 0 6.3 3 6.3 8.3z" fill="#ff7a4d"/></g>
   </g>
 </svg>

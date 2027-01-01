@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="mark-title">
   <title id="mark-title">Find Concerts mosher</title>
   <rect width="64" height="64" fill="#ffd91a"/>
-  <g transform="translate(4.5 1.8) scale(.84)">
+  <g transform="translate(4.5 1.1) scale(.84)">
     <path d="M14 30 6 37 1 29" fill="none" stroke="#111" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M20 27 28 24 29 13" fill="none" stroke="#111" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M12.5 29 18.5 25.5 28.5 38 23 42.5z" fill="#111" stroke="#111" stroke-width="5.5" stroke-linejoin="round"/>
-    <path d="M26 42 29.5 51.5 24.5 60" fill="none" stroke="#111" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <g transform="translate(23.5 60) rotate(91) scale(0.85)" stroke="#111" stroke-linejoin="round"><path d="M-5-4.5C-2-6-1-8-.5-11c.4-3.5 2-5.5 5-5.5V6H-5z" fill="#ff7a4d" stroke-width="2.5"/><path d="M4-17.5c3 0 5 1.5 5 4V4.5C9 6.5 8 7.5 6 7.5H4z" fill="#fff" stroke-width="2.5"/></g>
+    <path d="M25 41 28 51 26 62" fill="none" stroke="#111" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="translate(26 68.5) scale(0.95 0.95)" stroke="#111" stroke-width="2.5" stroke-linejoin="round"><path d="M-4.8-8.5H4C5-5.5 8-4.8 10.5-4c1.8.6 2.5 1.8 2.5 4H-5.5z" fill="#ff7a4d"/><path d="M-6-2.5H13.3V-1c0 1.7-1 2.5-2.5 2.5H-4C-5.5 1.5-6 .8-6-.5z" fill="#fff"/></g>
     <path d="M27 37 44 22 50 40 29 43.5z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
     <path transform="translate(45.5 29) rotate(18) scale(1.15)" d="M0-19C-7-19-10.5-14.5-10.5-8.5-10.5-3-7.5 0-7.5 5v4.5c0 5 3 8.5 7.5 8.5s7.5-3.5 7.5-8.5V5c0-5 3-8 3-13.5C10.5-14.5 7-19 0-19z" fill="#ff7a4d" stroke="#111" stroke-width="2.8"/>
     <g transform="translate(51 26) rotate(18) scale(1.15)" stroke="#111"><path d="M0-19C-7-19-10.5-14.5-10.5-8.5-10.5-3-7.5 0-7.5 5v4.5c0 5 3 8.5 7.5 8.5s7.5-3.5 7.5-8.5V5c0-5 3-8 3-13.5C10.5-14.5 7-19 0-19z" fill="#fff" stroke-width="2.8"/><path d="m-6.5-12 6.5 4 6.5-4M-6-4.5l6 4 6-4M-4.5 10h9" fill="none" stroke-width="3.8"/></g>

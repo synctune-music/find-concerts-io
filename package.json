@@ -21,6 +21,7 @@
     "export:local": "tsx scripts/local-gigs.ts export",
     "import:local": "tsx scripts/local-gigs.ts import",
     "build:static": "NEXT_PUBLIC_STATIC_SITE=1 next build",
+    "social-image": "tsx scripts/social-image.ts",
     "worker": "tsx scripts/worker.ts",
     "import:workbook": "tsx scripts/import-workbook.ts",
     "account:admin": "tsx scripts/admin.ts",
@@ -81,6 +82,9 @@
   "overrides": {
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.5"
+    },
+    "@sentry/bundler-plugins": {
+      "glob": "^15.0.20"
     }
   },
   "allowScripts": {

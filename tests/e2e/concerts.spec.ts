@@ -3,6 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { randomUUID } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import sharp from 'sharp';
 import writeXlsxFile from 'write-excel-file/node';
 import { concert } from '../fixtures';
 
@@ -288,6 +289,23 @@ test('mosher branding loads from the shared mark and a valid home-screen icon', 
     homeScreenWidth: 180,
     homeScreenHeight: 180,
   });
+});
+
+test('shared links show the site picture', async ({ page, request }) => {
+  await page.goto('/');
+  const content = (selector: string) =>
+    page.locator(`meta[${selector}]`).getAttribute('content');
+  expect(await content('name="twitter:card"')).toBe('summary_large_image');
+  expect(await content('property="og:title"')).toBe(await page.title());
+  const url = new URL((await content('property="og:image"'))!);
+  expect(url.pathname).toBe('/social.png');
+  const picture = await request.get(url.pathname);
+  expect(picture.headers()['content-type']).toBe('image/png');
+  const { width, height } = await sharp(await picture.body()).metadata();
+  expect([width, height].map(String)).toEqual([
+    await content('property="og:image:width"'),
+    await content('property="og:image:height"'),
+  ]);
 });
 
 test('dark mode is the default even on light systems, persists, and synchronizes between tabs', async ({

@@ -1,4 +1,4 @@
-const CACHE = 'find-concerts-public-shell-v4';
+const CACHE = 'find-concerts-public-shell-v5';
 const scope = new URL(self.registration.scope);
 const offline = new URL('offline.html', scope).href;
 
